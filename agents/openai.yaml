@@ -1,0 +1,4 @@
+interface:
+  display_name: "Easy PPT"
+  short_description: "制作中文演示文稿，优先使用文献原图。指定高校后主动检索并嵌入官方校徽。"
+  default_prompt: "请用 $easy-ppt-skill 制作中文 PPT。指定汇报高校时主动检索并放置官方校徽，匿名稿除外。封面、目录计入总页数，目录紧随封面。使用居中陈述式标题、标题下横线、左对齐正文、每页至少一张贴边内容图和纯白底表格，并逐页检查。"
